@@ -1,0 +1,30 @@
+body{
+    background-image: url(./assets/images\ bg.jfif);
+    color: red;
+    font-family: bold italic;
+    
+}
+.container{
+    margin-top: 200px;
+    margin-left: 400px;
+    text-align: center;
+    justify-content: center;
+    width: 500px;
+    height: 200px;
+    padding: 20px;
+    background-color: lightblue;
+justify-content: center;
+    border-radius: 15px;
+    border: 2px solid black;
+    color: red;
+
+}
+button{
+    background-color: pink;
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    color:green;
+}
